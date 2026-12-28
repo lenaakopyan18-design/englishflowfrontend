@@ -42,6 +42,7 @@
   font-size: 0.86rem;
   font-weight: 500;
   min-width: 210px;
+  box-shadow: var(--shadow-xs);
 }
 
 .vocab-load-more {
@@ -62,6 +63,7 @@
   font-size: 0.84rem;
   font-weight: 500;
   color: var(--text-secondary);
+  box-shadow: var(--shadow-xs);
   transition: all var(--transition-fast);
 }
 

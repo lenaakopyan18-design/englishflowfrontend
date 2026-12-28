@@ -5,6 +5,7 @@
   height: var(--navbar-height);
   background-color: var(--bg-surface);
   border-bottom: 1px solid var(--border-default);
+  box-shadow: var(--shadow-xs);
   backdrop-filter: blur(10px);
 }
 
