@@ -22,7 +22,7 @@ export function TbcLogo({ compact = false, className = '' }) {
       }}
     >
       <img
-        src="/tbc-logo.png"
+        src={`${import.meta.env.BASE_URL}tbc-logo.png`}
         alt="TBC"
         style={{
           height: compact ? '22px' : '28px',
